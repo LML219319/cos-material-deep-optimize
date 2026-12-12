@@ -1,0 +1,7 @@
+interface:
+  display_name: "素材图深度优化"
+  short_description: "基于素材图重配色换动作换背景并加水印的9:16深度优化"
+  default_prompt: "使用 $cos-material-deep-optimize 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
